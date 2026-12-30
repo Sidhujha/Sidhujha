@@ -7,7 +7,7 @@
 - 🛠️ **What I work on:** reproducible Docker evaluation environments, pytest graders that hold up against reward hacking, agent difficulty calibration, RLHF/SFT data and LLM evaluation.
 - 🧠 **Also:** 700+ LeetCode problems solved (Knight rank). My solutions are in [LeetCode](https://github.com/Sidhujha/LeetCode).
 - 👨‍💻 **Portfolio:** [sidjha.netlify.app](https://sidjha.netlify.app/)
-- 📄 **Resume:** [My Resume](https://drive.google.com/file/d/1iHeXyP-7r-Qw58l6pA5-WPjSF6L6_oPs/view?usp=sharing)
+- 📄 **Resume:** [My Resume](https://github.com/Sidhujha/Sidhujha/blob/main/Siddharth_Kumar_Jha_Resume.pdf)
 - 📫 **Reach me:** Sidjha1454@gmail.com
 
 <h3 align="left">Connect with me:</h3>
