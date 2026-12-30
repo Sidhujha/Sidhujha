@@ -1,6 +1,5 @@
 <h1 align="center">Hi 👋, I'm Siddharth Kumar Jha</h1>
 <h3 align="center">AI/GenAI Engineer & Data Scientist · Agentic AI · LLM Evaluation & Benchmark Engineering</h3>
-<img align="right" alt="coding" width="400" src="https://camo.githubusercontent.com/2366b34bb903c09617990fb5fff4622f3e941349e846ddb7e73df872a9d21233/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966">
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sidhujha&label=Profile%20views&color=0e75b6&style=flat" alt="sidhujha" /> </p>
 
 - 🔭 **Now:** AI Benchmark Expert & Auditor at **Mercor**. I design, review and audit expert-level benchmark tasks that evaluate frontier AI coding agents.
@@ -39,7 +38,7 @@
 <a href="https://neo4j.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/neo4j/neo4j-original.svg" alt="neo4j" width="40" height="40"/></a>
 <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
 <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/></a>
-<a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/></a>
+<a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="flask" width="40" height="40"/></a>
 </p>
 
 <h3 align="left">Featured projects:</h3>
@@ -52,8 +51,9 @@
 | [House-Price-Prediction-System](https://github.com/Sidhujha/House-Price-Prediction-System) | Predicts house sale prices from property features | pandas, scikit-learn |
 | [Customer-Lifetime-Value-Prediction-System](https://github.com/Sidhujha/Customer-Lifetime-Value-Prediction-System) | Predicts an insurance customer's lifetime value | pandas, scikit-learn |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sidhujha&show_icons=true&locale=en&layout=compact" alt="sidhujha" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sidhujha&show_icons=true&locale=en" alt="sidhujha" /></p>
+<p align="left">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sidhujha&theme=default" alt="GitHub stats" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sidhujha&theme=default" alt="Most used languages" height="165" />
+</p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sidhujha&" alt="sidhujha" /></p>
